@@ -1,6 +1,7 @@
 
 ***
 ### Wiki Oficial: 
+1. **Lista de Materiales:**  http://reprap.org/wiki/Prusa_i3_Rework_Bill_of_materials
 1. **Introduccion:**  http://reprap.org/wiki/Prusa_i3_Rework_Introduction
 1. **Ensambalado del Eje Y:** http://reprap.org/wiki/Prusa_i3_Rework_Y_axis_assembly
 1. **Ensambalado del Eje X:** http://reprap.org/wiki/Prusa_i3_Rework_X_axis_assembly
