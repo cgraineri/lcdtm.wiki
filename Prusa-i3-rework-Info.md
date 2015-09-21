@@ -1,5 +1,3 @@
-# Prusa i3 rework Info
-
 ### Wiki Oficial: 
 1. **Introduccion:**  http://reprap.org/wiki/Prusa_i3_Rework_Introduction
 1. **Ensambalado del Eje Y:** http://reprap.org/wiki/Prusa_i3_Rework_Y_axis_assembly
