@@ -19,16 +19,16 @@
 ***
 ### Archivos 3D: 
 
-[Archivos de piezas para I3](http://www.thingiverse.com/thing:119616/#files)
-[Modelos de ejemplo para imprimir](http://www.rascomras.com/)
+* [Archivos de piezas para I3](http://www.thingiverse.com/thing:119616/#files)
+* [Modelos de ejemplo para imprimir](http://www.rascomras.com/)
 
 
 ***
 ### Varios: 
 
-[Manual de Cura](http://www.zonamaker.com/impresion-3d/software-imp3d/manual-de-cura)
-[Guia de armado](http://www.zonamaker.com/impresion-3d/crea-impresora)
-[Info del Display](http://www.zonamaker.com/impresion-3d/mejoras-trucos-y-consejos/pantalla-lcd)
+* [Manual de Cura](http://www.zonamaker.com/impresion-3d/software-imp3d/manual-de-cura)
+* [Guia de armado](http://www.zonamaker.com/impresion-3d/crea-impresora)
+* [Info del Display](http://www.zonamaker.com/impresion-3d/mejoras-trucos-y-consejos/pantalla-lcd)
 
 
 
@@ -44,4 +44,4 @@
 ***
 ### Curiosidades y otras yerbas: 
 
-[Te queres matar](http://www.dx.com/es/p/geeetech-acrylic-mendel-i3-3d-printer-support-5-type-filament-black-1-75mm-filament-0-3mm-nozzle-378049?utm_source=dx&utm_medium=edm&utm_campaign=es20150917DIYproducts#.VfyujvSgsqt)
+* [Te queres matar](http://www.dx.com/es/p/geeetech-acrylic-mendel-i3-3d-printer-support-5-type-filament-black-1-75mm-filament-0-3mm-nozzle-378049?utm_source=dx&utm_medium=edm&utm_campaign=es20150917DIYproducts#.VfyujvSgsqt)
