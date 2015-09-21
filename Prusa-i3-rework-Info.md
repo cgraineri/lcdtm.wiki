@@ -1,5 +1,4 @@
-# Hub de documentacion  
-## Prusa i3 rework Original
+# Prusa i3 rework Info
 
 ### Wiki Oficial: 
 1. **Introduccion:**  http://reprap.org/wiki/Prusa_i3_Rework_Introduction
@@ -11,6 +10,7 @@
 1. **Ensamblado del Extrusor:** http://reprap.org/wiki/Prusa_i3_Rework_Extruder_assembly
 1. **Cableado y Electronica:** http://reprap.org/wiki/Prusa_i3_Rework_Electronics_and_wiring
 1. **FirmWare:** http://reprap.org/wiki/Prusa_i3_Rework_Firmware
+
 
 ### Info no Oficial: 
 1. blah
