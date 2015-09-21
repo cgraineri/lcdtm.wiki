@@ -1,3 +1,5 @@
+
+***
 ### Wiki Oficial: 
 1. **Introduccion:**  http://reprap.org/wiki/Prusa_i3_Rework_Introduction
 1. **Ensambalado del Eje Y:** http://reprap.org/wiki/Prusa_i3_Rework_Y_axis_assembly
@@ -10,7 +12,11 @@
 1. **FirmWare:** http://reprap.org/wiki/Prusa_i3_Rework_Firmware
 
 
+***
+
 ### Info no Oficial: 
 1. blah
 1. blah
 1. blah
+
+***
