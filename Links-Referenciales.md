@@ -23,6 +23,13 @@
 * [Modelos de ejemplo para imprimir](http://www.rascomras.com/)
 * [3D Printed Drag Chain](http://www.thingiverse.com/make:1429)
 
+### Fuente
+http://reprap.org/wiki/PC_Power_Supply
+http://reprap.org/wiki/Choosing_a_Power_Supply_for_your_RepRap
+
+### Electronica
+http://reprap.org/wiki/RAMPS_1.4
+http://reprap.org/wiki/Gen7_Board-AVR_1.5 (para usar directamente con fuentes atx de pc)
 
 ***
 ### Varios: 
