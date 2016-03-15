@@ -44,6 +44,7 @@ http://reprap.org/wiki/Gen7_Board-AVR_1.5 (para usar directamente con fuentes at
 * [Manual de Cura](http://www.zonamaker.com/impresion-3d/software-imp3d/manual-de-cura)
 * [Guia de armado](http://www.zonamaker.com/impresion-3d/crea-impresora)
 * [Info del Display](http://www.zonamaker.com/impresion-3d/mejoras-trucos-y-consejos/pantalla-lcd)
+* [Bitacora] (https://github.com/cgraineri/lcdtm/wiki/Bitacora-Prusa-i3-Rework)
 
 
 ***
