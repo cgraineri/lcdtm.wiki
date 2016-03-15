@@ -1,14 +1,15 @@
 **# Bitacora**
+      La idea a es volcar en esta pagina todas esas cosas que nos complicaron la vida, que nos resultaron utiles, o nos orientaron de alguna forma para acercarnos al fin ultimo, imprimir. Estas experiencias serán presentadas de la forma en que nostrois conocimos la impresora, de forma que sea una inmersion paso a paso en nuestra experiencia con esta impresora, pero contada desde el conocimiento adquirido. 
 
-           La idea a es volcar en esta pagina todas esas cosas que nos complicaron la vida, que nos resultaron utiles, o nos orientaron de alguna forma para acercarnos al fin ultimo, imprimir.
+# Algunos conceptos bien basicos
 
 **Primero lo Primero, Que es que:**  El tema es muy extenso, les recomiendo que lean, busquen, averiguen e investiguen. Para el bien de esta charla vamos a hacer una breve descripcion de algunas cosas fundamentales relacionadas con el modelado deposicion de material fundido o Fused deposition modeling (FDM).
 
-**Para que sirve: **Es importante tener espectativas claras y ajustadas de la realidad, si bien hay aplicaciones en medicina, nanotecnologia, gastronomia, arquitectura, etc. Su uso mas comun es el de prototipado rapido (sobre todo con las impresoras hogareñas construidas por hobbistas), si se logra una buena impresion las piezas tienen bastante buen aspecto y son resistentes, acorde al material que se utilice para la impresion.
+**Para que sirve: ** Es importante tener espectativas claras y ajustadas de la realidad, si bien hay aplicaciones en medicina, nanotecnologia, gastronomia, arquitectura, etc. Su uso mas comun es el de prototipado rapido (sobre todo con las impresoras hogareñas construidas por hobbistas), si se logra una buena impresion las piezas tienen bastante buen aspecto y son resistentes, acorde al material que se utilice para la impresion.
 
 **Que materiales se usan para imprimir:** Hay varios, los mas comunes son PLA y ABS. El primero un compuesto biodegradable, que se imprime a menor temperatura, es mas delicado y se degrada con el tiempo. El segundo es un tipo de plastico, no se degrada NUNCA, se funde a mayor temperatura, lo que supone una complejidad extra (nostros arrancamos con este ultimo y no sentimos que sea mas complicado de manejar) pero su resistencia es mayor a la friccion y traccion. Tmabien hay otro materiales flexibles o reciclados de botella pet, etc. Si desean incursionar con otros materiales asegurense de de conocer los aspectos relacionados a la toxicidad, temperatura de fusion y demas caracteristicas.
 
-Ahora si, pasamos las experiencias personales.
+# Experiencias personales
 
 **el Marco:** Elegimos marco de madera, mdf de 0,9 (finalmente era de 0,6). Era bonito, bueno y barato... cuando consultamos a los que "saben" nos dijeron que incluso por las absorcion de las vibraciones podriamos obtener mejores redultados que en uno mas rigido. La diferencia en dinero era bastante y el presupuesto bajo, no se discutio mas.
 
