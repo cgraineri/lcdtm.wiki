@@ -1,4 +1,4 @@
-**L**a idea de esta vitacora es volcar en esta pagina todas esas cosas que nos complicaron la vida, que nos resultaron utiles, o nos orientaron de alguna forma para acercarnos al fin ultimo de imprimir. Estas experiencias serán presentadas en el orden en que nostros encaramos la impresora, de forma que sea una inmersion paso a paso en nuestra experiencia, pero contada desde el conocimiento adquirido. 
+**L**a idea de esta bitacora es volcar en esta pagina todas esas cosas que nos complicaron la vida, que nos resultaron utiles, o nos orientaron de alguna forma para acercarnos al fin ultimo de imprimir. Estas experiencias serán presentadas en el orden en que nostros encaramos la impresora, de forma que sea una inmersion paso a paso en nuestra experiencia, pero contada desde el conocimiento adquirido. 
 
 ## Algunos conceptos bien basicos
 
